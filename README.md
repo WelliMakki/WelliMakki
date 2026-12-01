@@ -1,4 +1,4 @@
-# Walleed Makki
+# Waleed M Makki
 
 Senior Flutter developer based in Saudi Arabia. I build and ship mobile apps for iOS and Android, mostly in logistics, e-commerce, payments and government-integrated systems.
 
